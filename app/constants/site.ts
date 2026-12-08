@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create course, module, and lesson progress models",
       "Gate learning routes by active membership",
       "Replace placeholder content with student dashboard surfaces"
+    ]
+  },
+  "login": {
+    "eyebrow": "Learner login",
+    "title": "Move students directly into lessons, progress, and the next learning action.",
+    "description": "Sign in to resume modules, downloads, and member-only tracks from one calm learning surface.",
+    "audience": "Learners paying for evergreen courses and lesson libraries",
+    "emailLabel": "Learning email",
+    "emailPlaceholder": "learner@academy.com",
+    "emailHint": "Use the email attached to your course membership or lesson library access.",
+    "trustPoints": [
+      "Members can return to progress, next lessons, and resources without friction.",
+      "Course access and recurring billing stay connected to the same learner identity.",
+      "The entry surface can reassure buyers that structure and continuity are already built in."
     ]
   },
   "heroMetrics": [
